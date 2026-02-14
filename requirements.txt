@@ -1,9 +1,11 @@
 streamlit
 opencv-python-headless
-tflite-runtime
-numpy<2.0.0
+tensorflow
+numpy==1.26.4
 plotly
 pandas
 pillow
 streamlit-webrtc
 av
+tensorflow-macos
+tensorflow-metal
