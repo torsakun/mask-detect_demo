@@ -7,5 +7,5 @@ pandas
 pillow
 streamlit-webrtc
 av
-tensorflow-macos
-tensorflow-metal
+#tensorflow-macos
+#tensorflow-metal
